@@ -21,13 +21,13 @@
 ## 📸 Screenshots
 
 ### Página Inicial
-![Dashboard](frontend/public/01.png)
+![Dashboard](01.png)
 
 ### Listagem de Containers
-![Containers](frontend/public/02.png)
+![Containers](02.png)
 
 ### Ações de Gerenciamento
-![Actions](frontend/public/03.png)
+![Actions](03.png)
 
 ## 📋 Pré-requisitos
 
